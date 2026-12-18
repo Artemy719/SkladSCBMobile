@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Склад СЦБ</string>
+    <string name="title_login">Вход в систему</string>
+    <string name="title_stock">Остатки на складе</string>
+    <string name="title_new_request">Новая заявка</string>
+    <string name="title_my_requests">Мои заявки</string>
+
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_search">Поиск материала</string>
+    <string name="hint_quantity">Количество</string>
+    <string name="label_material">Материал</string>
+    <string name="stock_hint">Красным выделены материалы, остаток которых ниже минимального</string>
+
+    <string name="btn_login">Войти</string>
+    <string name="btn_stock">Остатки на складе</string>
+    <string name="btn_new_request">Новая заявка</string>
+    <string name="btn_my_requests">Мои заявки</string>
+    <string name="btn_logout">Выход</string>
+    <string name="btn_send">Отправить заявку</string>
+    <string name="btn_save">Сохранить изменения</string>
+    <string name="btn_delete">Отменить заявку</string>
+
+    <string name="empty_requests">Заявок пока нет</string>
+    <string name="empty_stock">Материалы не найдены</string>
+    <string name="choose_material">— выберите материал —</string>
+</resources>

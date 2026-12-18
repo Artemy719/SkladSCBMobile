@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#1E4E8C</color>
+    <color name="primary_dark">#143765</color>
+    <color name="accent">#C62828</color>
+    <color name="low_stock">#C62828</color>
+    <color name="text_secondary">#555555</color>
+    <color name="status_new">#1E4E8C</color>
+    <color name="status_issued">#2E7D32</color>
+    <color name="divider">#DDDDDD</color>
+</resources>
